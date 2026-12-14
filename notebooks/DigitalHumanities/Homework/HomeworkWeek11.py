@@ -3,6 +3,9 @@
 #wordcloud as a module, so I had to do this to get it to work.
 python -m pip install jupytext
 jupytext --to ipynb notebooks/DigitalHumanities/Homework/HomeworkWeek11.py
+git add notebooks/DigitalHumanities/Homework/HomeworkWeek11.ipynb
+git commit -m "Add Homework Week 11 notebook"
+git push
 try:
     from wordcloud import WordCloud # type: ignore
 except ImportError:
