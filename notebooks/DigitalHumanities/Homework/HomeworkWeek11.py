@@ -2,7 +2,7 @@
 #I kept having every time I ran the code, it didn't recognize 
 #wordcloud as a module, so I had to do this to get it to work.
 python -m pip install jupytext
-jupytext --to ipynb HomeworkWeek11.py
+jupytext --to ipynb notebooks/DigitalHumanities/Homework/HomeworkWeek11.py
 try:
     from wordcloud import WordCloud # type: ignore
 except ImportError:
