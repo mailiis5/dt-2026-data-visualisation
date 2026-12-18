@@ -35,7 +35,7 @@ print("Last three letters:", title[-3:])
 print("Title in uppercase:", title.upper())
 
 
-!pip install wordcloud matplotlib
+pip install wordcloud matplotlib
 
 
 # Import libraries for the word cloud
